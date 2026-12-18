@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --background: #F1F5F9;
+    --card: #FFFFFF;
+    --text: #172554;
+    --secondary: #64748B;
+    --primary: #172554;
+    --accent: #0284C7;
+    --border: #CBD5E1;
+    --shadow: rgba(15, 23, 42, 0.08);
+}
+
+body.dark {
+    --background: #0B1220;
+    --card: #172338;
+    --text: #F8FAFC;
+    --secondary: #A6B3C5;
+    --primary: #0284C7;
+    --accent: #38BDF8;
+    --border: #33445B;
+    --shadow: rgba(0, 0, 0, 0.25);
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    transition: 0.3s;
+}
+
+button, input {
+    font: inherit;
+}
+
+.page {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.brand h1 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--accent);
+    font-size: 14px;
+}
+
+.theme-btn {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card);
+    color: var(--text);
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-btn:hover {
+    transform: scale(1.06);
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    min-height: 580px;
+}
+
+.intro {
+    text-align: center;
+    padding: 30px;
+}
+
+.delivery-icon {
+    font-size: 85px;
+    margin-bottom: 20px;
+}
+
+.intro h2 {
+    font-size: 42px;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.intro > p {
+    color: var(--secondary);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.feature {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 18px 12px;
+    border-radius: 15px;
+    flex: 1;
+    box-shadow: 0 5px 15px var(--shadow);
+}
+
+.feature span {
+    font-size: 25px;
+}
+
+.feature p {
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: 10px;
+}
+
+.login-card {
+    background: var(--card);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.login-card h2 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: var(--secondary);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 18px 0 9px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    background: var(--background);
+    color: var(--text);
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.12);
+}
+
+input::placeholder {
+    color: var(--secondary);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 11px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--accent);
+}
+
+.submit-btn span {
+    margin-right: 8px;
+}
+
+#message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+    color: var(--accent);
+    line-height: 1.6;
+}
+
+.payment-note {
+    margin-top: 20px;
+    padding: 12px;
+    background: var(--background);
+    border-radius: 10px;
+    text-align: center;
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    color: var(--secondary);
+}
+
+footer p {
+    color: var(--text);
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+footer span, footer small {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+
+    .main {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .intro {
+        padding: 15px 5px;
+    }
+
+    .intro h2 {
+        font-size: 30px;
+    }
+
+    .delivery-icon {
+        font-size: 60px;
+    }
+
+    .features {
+        margin-top: 25px;
+    }
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .features {
+        gap: 7px;
+    }
+
+    .feature {
+        padding: 13px 5px;
+    }
+
+    .feature p {
+        font-size: 10px;
+    }
+
+}

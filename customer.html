@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAMAKA | إنشاء طلب</title>
+<link rel="stylesheet" href="customer.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<header class="header">
+<div class="brand">
+<img src="images/logo.png" alt="SAMAKA">
+<div>
+<h2>SAMAKA</h2>
+<span>سمكة دليفري</span>
+</div>
+</div>
+<button id="themeToggle">🌙</button>
+</header>
+<main class="container">
+<section class="heading">
+<h1>اطلب توصيلك الآن</h1>
+<p>حدد مكان الاستلام ومكان التسليم على الخريطة</p>
+</section>
+<section class="locations">
+<div class="location-box">
+<span class="point a">A</span>
+<div>
+<h3>نقطة الاستلام</h3>
+<p id="pickupText">لم يتم تحديد المكان بعد</p>
+</div>
+</div>
+<div class="location-box">
+<span class="point b">B</span>
+<div>
+<h3>نقطة التسليم</h3>
+<p id="dropoffText">لم يتم تحديد المكان بعد</p>
+</div>
+</div>
+</section>
+<div class="map-instructions">
+اضغط على الخريطة لتحديد نقطة A ثم نقطة B
+</div>
+<div id="map"></div>
+<div class="map-actions">
+<button id="resetMap" class="reset-btn">
+إعادة تحديد المواقع
+</button>
+<button id="myLocation" class="location-btn">
+موقعي الحالي
+</button>
+</div>
+<section class="details">
+<h2>تفاصيل التوصيل</h2>
+<label for="category">نوع الحاجة</label>
+<select id="category">
+<option value="">اختر نوع الحاجة</option>
+<option>أكل ومشروبات</option>
+<option>ملابس</option>
+<option>مشتريات</option>
+<option>أوراق ومستندات</option>
+<option>أخرى</option>
+</select>
+<label for="description">تفاصيل الطلب</label>
+<textarea id="description" placeholder="اكتب تفاصيل الحاجة المطلوب توصيلها"></textarea>
+<label for="receiverPhone">رقم هاتف المستلم</label>
+<input id="receiverPhone" type="tel" placeholder="01xxxxxxxxx" maxlength="11">
+</section>
+<section class="price-box">
+<h3>أجرة التوصيل</h3>
+<p>سيتم حساب سعر التوصيل بعد تحديد المسار والتعريفة.</p>
+<strong>سعر المنتج غير شامل</strong>
+<div class="payment">
+💵 أجرة التوصيل: كاش عند الاستلام
+</div>
+</section>
+<button id="confirmOrder" class="confirm-btn">
+تأكيد الطلب
+</button>
+<p id="message"></p>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="customer.js"></script>
+</body>
+</html>
